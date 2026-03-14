@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <app-card-form-2
+            (emitCard)="onAdd($event)">
+
+            </app-card-form-2>
+        </div>
+        <div class="col-md-12">
+            <app-card-list-2
+             [cardArr]="cardArr">
+
+            </app-card-list-2>
+        </div>
+    </div>

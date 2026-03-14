@@ -1,0 +1,18 @@
+<form #todoForm="ngForm"
+(ngSubmit)="onSubmit()">
+    <div class="form-group">
+        <label for="todoItem">Todo</label>
+        <input
+        required 
+        ngModel
+        name="todoItem"
+        #todoItem="ngModel"
+        type="text" class="form-control">
+
+        <strong class="text-danger" *ngIf="todoItem.touched && todoItem.hasError('required')">
+            Todo is  Required Field</strong>
+    </div>
+    <button *ngIf="!isInEditMode" class="btn btn-primary btn-block" [disabled]="todoForm.invalid">Submit Todo</button>
+    <button *ngIf="isInEditMode" class="btn btn-warning btn-block" type="button" (click)="onUpdate()">Update Todo</button>
+
+</form>

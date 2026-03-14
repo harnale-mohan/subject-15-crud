@@ -1,0 +1,16 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-5">
+            <app-student-form-2
+            (emitAddStd)="onNewAdd($event)">
+
+            </app-student-form-2>
+        </div>
+        <div class="col-md-7">
+            <app-student-list-2
+            [stdArr]="stdArr">
+
+            </app-student-list-2>
+        </div>
+    </div>
+</div>

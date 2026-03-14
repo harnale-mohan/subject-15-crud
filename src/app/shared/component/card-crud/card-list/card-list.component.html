@@ -1,0 +1,16 @@
+<div class="row">
+    <div class="col-md-4  mb-4" *ngFor="let cardObj of cardArr, trackBy : trackById">
+        <div class="card h-100 mt-4">
+            <div class="card-header text-center">
+                <strong>{{cardObj.title}}</strong>
+            </div>
+            <div class="card-body text-center">
+                <strong>{{cardObj.content}}</strong>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+                <button mat-mini-fab color="primary" (click)="onEdit(cardObj)"><mat-icon>edit</mat-icon></button>
+                <button mat-mini-fab color="warn" (click)="onRemove(cardObj.id)"><mat-icon>delete</mat-icon></button>
+            </div>
+        </div>
+    </div>
+</div>

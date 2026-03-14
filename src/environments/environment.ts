@@ -3,7 +3,8 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  BLOG_URL : 'https://blog-task-cfe0a-default-rtdb.firebaseio.com'
 };
 
 /*

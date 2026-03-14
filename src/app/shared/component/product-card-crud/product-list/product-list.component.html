@@ -1,0 +1,22 @@
+<div class="row" *ngIf="prodArr.length > 0 ; else noCards">
+    <div class="col-md-4 mb-4 h-100" *ngFor="let prod of prodArr; trackBy : trackById">
+        <mat-card>
+            <mat-card-title-group>
+                <mat-card-title>{{prod.title}}</mat-card-title>
+                <img mat-card-md-image src="{{prod.imgUrl}}">
+            </mat-card-title-group>
+            <mat-card-content>
+                {{prod.content}}
+            </mat-card-content>
+            <mat-divider></mat-divider>
+            <div class="d-flex justify-content-between">
+                <button mat-mini-fab color="primary" (click)="onEdit(prod)"><mat-icon>edit</mat-icon></button>
+                <button mat-mini-fab color="warn" (click)="onRemove(prod.id)"><mat-icon>delete</mat-icon></button>
+            </div>
+        </mat-card>
+    </div>
+</div>
+
+<ng-template #noCards>
+    <strong class="alert alert-danger mt-8">NO Cards Available.</strong>
+</ng-template>
